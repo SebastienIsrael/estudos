@@ -10,7 +10,7 @@ estudos/
 ├── python/                             # exercícios e projetos de Python
 │   ├── algoritmos/                     # ordenação, busca e problemas clássicos
 │   ├── class-and-object/               # orientação a objetos
-│   ├── dicionaries-and-set/            # dicionários e conjuntos
+│   ├── dictionaries-and-sets/          # dicionários e conjuntos
 │   └── estruturas-de-dados-lineares/   # lista ligada, tabela hash, etc.
 └── sql/                                # exercícios de SQL (consultas, modelagem)
 ```
