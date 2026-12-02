@@ -25,10 +25,5 @@ estudos/
 python python/algoritmos/merge-sort/merge_sort.py
 ```
 
-## Como adicionar conteúdo
 
-1. Crie uma pasta em `python/` ou `sql/` usando `kebab-case`.
-2. Adicione o arquivo com a solução (`.py` para Python, `.sql` para SQL).
-3. Rode `git add .`, `git commit -m "descreva o exercício"` e `git push`.
 
-O histórico dos exercícios de Python foi mantido: o conteúdo original foi movido para `python/` com `git mv`.
